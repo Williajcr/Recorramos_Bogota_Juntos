@@ -1,0 +1,24 @@
+nombre,categorias,zona,costo_cop,duracion_h,lat,lon,nota
+Museo del Oro,museo historia cultura,Centro,5000,2,4.6019,-74.0720,
+Museo Botero,museo arte cultura,La Candelaria,0,1.5,4.5966,-74.0731,
+Museo Nacional,museo historia arte,Centro,0,2,4.6156,-74.0690,
+Plaza de Bolivar,historia arquitectura fotografia,La Candelaria,0,1,4.5981,-74.0760,
+Chorro de Quevedo,historia arte urbano gastronomia,La Candelaria,0,1,4.5975,-74.0696,
+Cerro de Monserrate,naturaleza mirador fotografia religion,Centro oriente,32000,3,4.6058,-74.0565,
+Quinta de Bolivar,museo historia jardines,Centro,5000,1.5,4.6022,-74.0627,
+Jardin Botanico,naturaleza familia parque,Engativa,8000,2.5,4.6668,-74.0998,
+Parque Simon Bolivar,naturaleza deporte parque familia,Teusaquillo,0,2,4.6584,-74.0935,
+Maloka,ciencia familia tecnologia,Salitre,30000,3,4.6300,-74.1070,Precio de referencia; confirma horarios y tarifas en el sitio oficial.
+Planetario de Bogota,ciencia astronomia familia,Centro,15000,1.5,4.6120,-74.0681,
+Plaza de Mercado de Paloquemao,gastronomia frutas mercado,Los Martires,20000,1.5,4.6159,-74.0886,
+Usaquen,gastronomia artesanias compras paseo,Usaquen,30000,3,4.6950,-74.0308,
+Mundo Aventura,parque diversiones atracciones juegos mecanicos familia,Kennedy,83000,5,4.617,-74.138,Pasaporte Gold: $83.000 en 2025. En temporada baja abre de viernes a domingo. Queda cerca de Plaza de las Américas.
+Salitre Mágico,parque diversiones atracciones juegos mecanicos familia,Salitre,64900,4,4.6575,-74.095,"Pasaporte Festival + Nitro desde $64.900 (dic. 2026). Festival de Navidad: 6, 11, 12, 13, 18, 19, 20 y 25 de diciembre, de 4 a 9 p. m."
+La Puerta Falsa,restaurante gastronomia comida tipica tamal ajiaco historia,La Candelaria,25000,1,4.5977,-74.075,Restaurante tradicional (Calle 11 # 6-50). Famoso por el tamal santafereño y el chocolate con queso. No recibe tarjeta de crédito. Precio estimado.
+Zona G,restaurante gastronomia gourmet comida cena,Chapinero,90000,2,4.6528,-74.059,Zona de restaurantes de cocina colombiana e internacional; hay opciones para distintos presupuestos. Precio por persona estimado.
+Zona T,restaurante gastronomia comida cena vida nocturna,Chapinero,80000,2,4.6665,-74.0545,Zona de restaurantes y bares. Precio por persona estimado.
+Parque de la 93,restaurante gastronomia cafe parque comida,Chicó,70000,2,4.6762,-74.0486,Parque rodeado de restaurantes y cafés. Precio por persona estimado.
+Plaza de Mercado La Perseverancia,restaurante gastronomia comida tipica mercado almuerzo,Santa Fe,25000,1.5,4.6145,-74.0655,Plaza de mercado tradicional con comida típica. Precio estimado de un almuerzo.
+Casa de la Moneda,museo historia cultura,La Candelaria,0,1.5,4.5967,-74.0737,Entrada gratuita. Confirma el día de cierre semanal.
+Biblioteca Luis Ángel Arango,biblioteca cultura arquitectura,La Candelaria,0,1,4.5968,-74.0738,Entrada gratuita.
+Parque Nacional,naturaleza parque deporte familia,Chapinero,0,1.5,4.6245,-74.064,Parque urbano de entrada libre.
