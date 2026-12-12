@@ -2,7 +2,7 @@
 
 Actividad entregable, Unidad III · UNIMINUTO
 **Caso 2:** Turismo y planificación de experiencias.
-**Integrantes:** William [completar apellidos y compañeros]
+**Integrantes:** William Castañeda, Ingrit Rodriguez,Alejandro Uribe
 
 ## Descripción
 Aplicación web que recibe una descripción (y opcionalmente una imagen), analiza intereses,
